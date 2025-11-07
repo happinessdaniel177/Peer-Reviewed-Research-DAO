@@ -24,6 +24,10 @@ epoch = 3.1
 path = 'contracts/research-milestones.clar'
 clarity_version = 3
 epoch = 3.1
+[contracts.research-disputes]
+path = 'contracts/research-disputes.clar'
+clarity_version = 3
+epoch = 3.1
 [repl.analysis]
 passes = ['check_checker']
 
