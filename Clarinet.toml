@@ -1,0 +1,42 @@
+[project]
+name = 'Peer-Reviewed-Research-DAO'
+description = ''
+authors = []
+telemetry = true
+cache_dir = '.\.cache'
+requirements = []
+[contracts.Peer-Reviewed-Research-DAO]
+path = 'contracts/Peer-Reviewed-Research-DAO.clar'
+clarity_version = 3
+epoch = 3.1
+
+[contracts.research-collaboration]
+path = 'contracts/research-collaboration.clar'
+clarity_version = 3
+epoch = 3.1
+
+[contracts.research-citations]
+path = 'contracts/research-citations.clar'
+clarity_version = 3
+epoch = 3.1
+
+[contracts.research-milestones]
+path = 'contracts/research-milestones.clar'
+clarity_version = 3
+epoch = 3.1
+[contracts.research-disputes]
+path = 'contracts/research-disputes.clar'
+clarity_version = 3
+epoch = 3.1
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
+
+[repl.remote_data]
+enabled = false
+api_url = 'https://api.hiro.so'
